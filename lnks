@@ -1,0 +1,19 @@
+Te dejo solo las más importantes (no saturar):
+
+Scenarios & executors
+https://grafana.com/docs/k6/latest/using-k6/scenarios/
+
+Constant arrival rate (open model)
+https://grafana.com/docs/k6/latest/using-k6/scenarios/executors/constant-arrival-rate/
+
+Thresholds (SLOs)
+https://grafana.com/docs/k6/latest/using-k6/thresholds/
+
+Web Dashboard & export
+https://grafana.com/docs/k6/latest/results-output/web-dashboard/
+
+WebSockets
+https://grafana.com/docs/k6/latest/using-k6/protocols/websockets/
+
+k6 browser (lo que faltaría)
+https://grafana.com/docs/k6/latest/using-k6-browser/
